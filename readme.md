@@ -1,21 +1,19 @@
-This Javascript code explores the backend of the task given. It mainly consists of several steps namely , importing modules ,  creating express application , 
-setting up the database and creating the GET and POST request Endpoint
+# Express + SQLite REST API (GDSC Task)
 
-GET METHOD:
+A minimal Node.js backend built with Express and SQLite demonstrating `GET` and `POST` REST endpoints over an in-memory database.
 
-![Screenshot 2024-08-02 094345](https://github.com/user-attachments/assets/01d380a8-d854-4fcc-931a-86c37ad36185)
+## Endpoints
 
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/get` | Retrieve all key-value records from the `data` table |
+| `POST` | `/post` | Insert a `{ key, value }` JSON payload into the `data` table |
 
+## Running Locally
 
+```bash
+npm install
+node app.js
+```
 
-POST METHOD:
-
-
-
-
-![Screenshot 2024-08-02 094220](https://github.com/user-attachments/assets/7c3aee86-528d-45c1-9d42-ef1e93d564e0)
-
-
-
-
-
+The server listens on `http://localhost:3000`.
